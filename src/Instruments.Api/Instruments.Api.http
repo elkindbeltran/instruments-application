@@ -1,0 +1,15 @@
+@InstrumentsApi = https://localhost:7174
+
+### Importar MS2000 o MS3000
+POST {{InstrumentsApi}}/api/imports
+Content-Type: multipart/form-data; boundary=InstrumentBoundary
+
+--InstrumentBoundary
+Content-Disposition: form-data; name="file"; filename="export.csv"
+Content-Type: text/csv
+
+< ./export.csv
+--InstrumentBoundary--
+
+### Consultar un análisis
+GET {{InstrumentsApi}}/api/analyses/00000000-0000-0000-0000-000000000000

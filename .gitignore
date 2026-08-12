@@ -1,0 +1,10 @@
+bin/
+obj/
+.vs/
+.idea/
+.dotnet/
+.dotnet-home/
+.dotnet-install.ps1
+tmp/
+*.user
+*.suo
